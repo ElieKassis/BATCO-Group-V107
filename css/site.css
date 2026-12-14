@@ -279,3 +279,12 @@ header.top nav.main a[aria-current="page"] { border-color: #3fd28c; color: #3fd2
 
 /* ---------- V7: the black band moves down to sit under the menu ---------- */
 header.top { background: linear-gradient(to bottom, #ffffff 0%, #000000 90%, #ffffff 100%); }
+
+/* ---------- V8: bigger photos on Home and Projects (sources are 920px wide, so they stay sharp) ---------- */
+.hero-grid { grid-template-columns: .9fr 1.1fr; }
+.hero-media { padding: 16px; }
+.hero-media img { width: 100%; max-width: 920px; height: auto; aspect-ratio: 920 / 334; }
+.grid { grid-template-columns: repeat(2, 1fr); gap: 32px; }
+.card .meta { padding: 22px 26px 26px; }
+.card h3 { font-size: 22px; }
+@media (max-width: 1000px) { .grid { grid-template-columns: 1fr; } }
