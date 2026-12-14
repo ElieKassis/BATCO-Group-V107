@@ -72,7 +72,7 @@ nav.main a:hover, nav.main a:focus-visible { border-color: var(--green); color: 
 .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 56px; align-items: center; }
 .brand-title {
   font-family: var(--display); font-weight: 700;
-  font-size: clamp(64px, 11vw, 150px);
+  font-size: clamp(40px, 6vw, 84px);
   line-height: .9; letter-spacing: -.01em; margin: 18px 0 24px; text-transform: uppercase;
 }
 .brand-title .g { color: var(--green); }
@@ -211,3 +211,22 @@ footer.foot p { margin: 0; font-size: 16px; color: var(--ink-soft); }
 a.svc { display: block; color: inherit; text-decoration: none; }
 a.svc:hover, a.svc:focus-visible { background: var(--offwhite); outline: none; }
 nav.main a[aria-current="page"] { border-color: var(--green); color: var(--green); background: #0f0f0f; }
+
+/* ---------- Careers form ---------- */
+.apply-form { max-width: 720px; display: grid; gap: 22px; }
+.field { display: grid; gap: 8px; }
+.field label { font-family: var(--mono); font-size: 15px; color: var(--green); letter-spacing: .04em; }
+.field input, .field textarea {
+  font: inherit; font-size: 18px; color: var(--ink); background: #0f0f0f;
+  border: 1px solid var(--line); padding: 12px 14px; border-radius: 0; width: 100%;
+}
+.field input:focus, .field textarea:focus { outline: 2px solid var(--green); outline-offset: 2px; }
+.field input[type="file"] { padding: 10px; color: var(--ink-soft); }
+.btn {
+  justify-self: start; font-family: var(--mono); font-size: 16px; letter-spacing: .04em;
+  background: var(--green); color: #000; border: 0; padding: 14px 26px; cursor: pointer;
+}
+.btn:hover, .btn:focus-visible { background: var(--ink); outline: none; }
+.form-note { margin: 0; }
+.thanks { max-width: 720px; border-left: 3px solid var(--green); padding: 18px 22px; background: #0f0f0f; }
+.thanks h3 { font-size: 26px; margin-bottom: 8px; }

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Careers | Batco Group</title>
+<meta name="claude:search" content="Careers page of Batco Group with a job application form: enter your name, email, the position you want, comments and attach your CV as a PDF.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=2">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Batco Group home"><img src="img/logo.png" alt="Batco Group logo"></a>
+    <nav class="main" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="mission.html">Mission &amp; Vision</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="certifications.html">Certifications</a>
+      <a href="contact.html">Contact</a>
+      <a href="careers.html" aria-current="page">Careers</a>
+    </nav>
+  </div>
+</header>
+<section class="sec" id="apply">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="idx">CAREERS</div><h2>Apply for a job</h2></div>
+    </div>
+    <p class="lede">Send us your application. Tell us the position you are applying for, add any comments, and attach your CV as a PDF.</p>
+
+    <form class="apply-form" action="https://formsubmit.co/elie.cassis@gmail.com" method="POST" enctype="multipart/form-data">
+      <input type="hidden" name="_subject" value="New job application - Batco Group website">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://eliekassis.github.io/BATCO-Group/careers.html?sent=1">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+      <div class="field">
+        <label for="fullname">Full name *</label>
+        <input id="fullname" name="name" type="text" required maxlength="200" autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="email">Email *</label>
+        <input id="email" name="email" type="email" required maxlength="150" autocomplete="email">
+      </div>
+      <div class="field">
+        <label for="position">Required job position *</label>
+        <input id="position" name="position" type="text" required maxlength="200">
+      </div>
+      <div class="field">
+        <label for="comments">Comments</label>
+        <textarea id="comments" name="comments" rows="5" maxlength="2000"></textarea>
+      </div>
+      <div class="field">
+        <label for="cv">CV (PDF only) *</label>
+        <input id="cv" name="cv" type="file" accept="application/pdf,.pdf" required>
+      </div>
+      <button class="btn" type="submit">Send application</button>
+      <p class="small form-note">Applications are sent by email to the Batco Group inbox. Your details are used only for recruitment.</p>
+    </form>
+
+    <div class="thanks" id="thanks" hidden>
+      <h3>Thank you</h3>
+      <p>Your application was sent. We will be in touch.</p>
+    </div>
+  </div>
+</section>
+<footer class="foot">
+  <div class="wrap">
+    <img src="img/logo.png" alt="Batco Group logo">
+    <p>Batco © 2026 · All Rights Reserved</p>
+  </div>
+</footer>
+<script>
+  if (new URLSearchParams(location.search).get('sent') === '1') {
+    document.querySelector('.apply-form').hidden = true;
+    document.getElementById('thanks').hidden = false;
+  }
+</script>
+</body>
+</html>
