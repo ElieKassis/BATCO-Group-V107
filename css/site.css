@@ -262,3 +262,11 @@ header.top nav.main a[aria-current="page"] { border-color: #0c4a2c; color: #0c4a
 /* ---------- V5: banner keeps the white-to-black gradient; the rest of the page is black ---------- */
 body { background: #000000; }
 .sec, footer.foot { background: #000000; }
+
+/* ---------- V5 (corrected): gradient on the header banner, page background black ---------- */
+header.top { background: linear-gradient(to top, #ffffff 0%, #000000 100%); border-bottom: 1px solid #333333; }
+header.top nav.main a { color: #000000; }
+header.top nav.main a:hover, header.top nav.main a:focus-visible { border-color: #000000; color: #000000; }
+header.top nav.main a[aria-current="page"] { border-color: #0c4a2c; color: #0c4a2c; background: transparent; }
+.banner { background: #000000; }
+.banner::before { background-image: linear-gradient(to right, rgba(63,210,140,.09) 1px, transparent 1px), linear-gradient(to bottom, rgba(63,210,140,.09) 1px, transparent 1px); }
