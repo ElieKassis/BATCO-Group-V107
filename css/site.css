@@ -248,3 +248,9 @@ header.top { background: #e4e4e4; border-bottom: 1px solid #c8c8c8; }
 header.top nav.main a { color: #000000; }
 header.top nav.main a:hover, header.top nav.main a:focus-visible { border-color: #0c4a2c; color: #0c4a2c; }
 header.top nav.main a[aria-current="page"] { border-color: #0c4a2c; color: #0c4a2c; background: transparent; }
+
+/* ---------- Darker gray header, logo on the same gray (V3) ---------- */
+header.top { background: #b5b5b5; border-bottom: 1px solid #9c9c9c; }
+header.top nav.main a { color: #000000; }
+header.top nav.main a:hover, header.top nav.main a:focus-visible { border-color: #000000; color: #000000; }
+header.top nav.main a[aria-current="page"] { border-color: #0c4a2c; color: #0c4a2c; background: transparent; }
