@@ -276,3 +276,6 @@ header.top { background: linear-gradient(to bottom, #ffffff 0%, #000000 68%, #ff
 header.top nav.main a { color: #ffffff; }
 header.top nav.main a:hover, header.top nav.main a:focus-visible { border-color: #ffffff; color: #ffffff; }
 header.top nav.main a[aria-current="page"] { border-color: #3fd28c; color: #3fd28c; background: transparent; }
+
+/* ---------- V7: the black band moves down to sit under the menu ---------- */
+header.top { background: linear-gradient(to bottom, #ffffff 0%, #000000 90%, #ffffff 100%); }
