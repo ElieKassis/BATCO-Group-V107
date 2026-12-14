@@ -3,7 +3,7 @@
    Layout: single column sections, 12-column grids on wide screens. */
 :root {
   --bg: #000000;
-  --offwhite: #0b0b0b;
+  --offwhite: #000000;
   --ink: #ffffff;
   --ink-soft: #c4c9c1;
   --green: #3fd28c;
@@ -17,6 +17,7 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
+  background: #000000;
   margin: 0;
   background: var(--bg);
   color: var(--ink);
@@ -257,3 +258,7 @@ header.top nav.main a[aria-current="page"] { border-color: #0c4a2c; color: #0c4a
 
 /* ---------- Banner gradient: white at the bottom, black at the top (V4) ---------- */
 .banner { background: linear-gradient(to top, #ffffff 0%, #000000 100%); }
+
+/* ---------- V5: banner keeps the white-to-black gradient; the rest of the page is black ---------- */
+body { background: #000000; }
+.sec, footer.foot { background: #000000; }
