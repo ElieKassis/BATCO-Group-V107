@@ -270,3 +270,9 @@ header.top nav.main a:hover, header.top nav.main a:focus-visible { border-color:
 header.top nav.main a[aria-current="page"] { border-color: #0c4a2c; color: #0c4a2c; background: transparent; }
 .banner { background: #000000; }
 .banner::before { background-image: linear-gradient(to right, rgba(63,210,140,.09) 1px, transparent 1px), linear-gradient(to bottom, rgba(63,210,140,.09) 1px, transparent 1px); }
+
+/* ---------- V6: header gradient white (top) -> black (just under the logo) -> white (bottom) ---------- */
+header.top { background: linear-gradient(to bottom, #ffffff 0%, #000000 68%, #ffffff 100%); border-bottom: 1px solid #333333; }
+header.top nav.main a { color: #ffffff; }
+header.top nav.main a:hover, header.top nav.main a:focus-visible { border-color: #ffffff; color: #ffffff; }
+header.top nav.main a[aria-current="page"] { border-color: #3fd28c; color: #3fd28c; background: transparent; }
