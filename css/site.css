@@ -230,3 +230,9 @@ nav.main a[aria-current="page"] { border-color: var(--green); color: var(--green
 .form-note { margin: 0; }
 .thanks { max-width: 720px; border-left: 3px solid var(--green); padding: 18px 22px; background: #0f0f0f; }
 .thanks h3 { font-size: 26px; margin-bottom: 8px; }
+
+/* ---------- Header banner in white (V3) ---------- */
+header.top { background: #ffffff; border-bottom: 1px solid #d6d8cf; }
+header.top nav.main a { color: #000000; }
+header.top nav.main a:hover, header.top nav.main a:focus-visible { border-color: #0c4a2c; color: #0c4a2c; }
+header.top nav.main a[aria-current="page"] { border-color: #0c4a2c; color: #0c4a2c; background: #ffffff; }
