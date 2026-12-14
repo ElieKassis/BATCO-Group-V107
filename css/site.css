@@ -242,3 +242,9 @@ header.top { background: #0c4a2c; border-bottom: 1px solid #0c4a2c; }
 header.top nav.main a { color: #ffffff; }
 header.top nav.main a:hover, header.top nav.main a:focus-visible { border-color: #ffffff; color: #ffffff; }
 header.top nav.main a[aria-current="page"] { border-color: #3fd28c; color: #3fd28c; background: transparent; }
+
+/* ---------- Header in light gray (V3) ---------- */
+header.top { background: #e4e4e4; border-bottom: 1px solid #c8c8c8; }
+header.top nav.main a { color: #000000; }
+header.top nav.main a:hover, header.top nav.main a:focus-visible { border-color: #0c4a2c; color: #0c4a2c; }
+header.top nav.main a[aria-current="page"] { border-color: #0c4a2c; color: #0c4a2c; background: transparent; }
