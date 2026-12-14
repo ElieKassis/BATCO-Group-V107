@@ -2,17 +2,17 @@
    Futuristic feel from hairline grids, a scanning light, mono labels and corner-bracket frames.
    Layout: single column sections, 12-column grids on wide screens. */
 :root {
-  --bg: #ffffff;
-  --offwhite: #f5f5ef;
-  --ink: #000000;
-  --ink-soft: #2b2b2b;
-  --green: #0c4a2c;
-  --green-soft: #1d6a43;
-  --line: #d6d8cf;
+  --bg: #000000;
+  --offwhite: #0b0b0b;
+  --ink: #ffffff;
+  --ink-soft: #c4c9c1;
+  --green: #3fd28c;
+  --green-soft: #2aa86e;
+  --line: #262a26;
   --display: "Chakra Petch", "Trebuchet MS", sans-serif;
   --body: "IBM Plex Sans", "Segoe UI", Arial, sans-serif;
   --mono: "IBM Plex Mono", Consolas, monospace;
-  color-scheme: light;
+  color-scheme: dark;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -42,8 +42,8 @@ p { margin: 0 0 1em; }
 .banner::before {
   content: ""; position: absolute; inset: 0; pointer-events: none;
   background-image:
-    linear-gradient(to right, rgba(12,74,44,.07) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(12,74,44,.07) 1px, transparent 1px);
+    linear-gradient(to right, rgba(63,210,140,.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(63,210,140,.09) 1px, transparent 1px);
   background-size: 56px 56px;
   mask-image: linear-gradient(to bottom, #000 30%, transparent 100%);
 }
@@ -83,12 +83,12 @@ nav.main a:hover, nav.main a:focus-visible { border-color: var(--green); color: 
 }
 .tagline span { display: block; white-space: nowrap; }
 .lede { font-size: 20px; max-width: 34em; color: var(--ink-soft); }
-.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 40px; border: 1px solid var(--line); background: #fff; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 40px; border: 1px solid var(--line); background: #0f0f0f; }
 .stat { padding: 18px 20px; border-right: 1px solid var(--line); }
 .stat:last-child { border-right: 0; }
 .stat b { display: block; font-family: var(--display); font-size: 34px; color: var(--green); line-height: 1; }
 .stat span { font-size: 15px; color: var(--ink-soft); }
-.hero-media { position: relative; padding: 14px; background: #fff; border: 1px solid var(--line); }
+.hero-media { position: relative; padding: 14px; background: #0f0f0f; border: 1px solid var(--line); }
 .hero-media img { width: 100%; height: auto; aspect-ratio: 920 / 334; object-fit: cover; }
 .hero-media::before, .hero-media::after {
   content: ""; position: absolute; width: 26px; height: 26px; border: 2px solid var(--green);
@@ -112,8 +112,8 @@ nav.main a:hover, nav.main a:focus-visible { border-color: var(--green); color: 
 
 /* ---------- Group ---------- */
 .members { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
-.member { border: 1px solid var(--line); padding: 32px; background: #fff; }
-.member .logo-box { background: #fff; padding: 0; margin-bottom: 22px; }
+.member { border: 1px solid var(--line); padding: 32px; background: #0f0f0f; }
+.member .logo-box { background: transparent; padding: 0; margin-bottom: 22px; }
 .member .logo-box img { height: 84px; width: auto; }
 .member h3 { font-size: 30px; margin-bottom: 10px; }
 .member p { font-size: 18px; color: var(--ink-soft); }
@@ -134,7 +134,7 @@ nav.main a:hover, nav.main a:focus-visible { border-color: var(--green); color: 
 
 /* ---------- Services ---------- */
 .services { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border: 1px solid var(--line); }
-.svc { padding: 36px 28px; border-right: 1px solid var(--line); background: #fff; }
+.svc { padding: 36px 28px; border-right: 1px solid var(--line); background: #0f0f0f; }
 .svc:last-child { border-right: 0; }
 .svc img { width: 93px; height: 92px; margin-bottom: 24px; }
 .svc h3 { font-size: 24px; margin-bottom: 8px; }
@@ -143,7 +143,7 @@ nav.main a:hover, nav.main a:focus-visible { border-color: var(--green); color: 
 
 /* ---------- Certifications ---------- */
 .certs { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 28px; align-items: center; }
-.cert { background: #fff; border: 1px solid var(--line); padding: 24px; display: flex; align-items: center; justify-content: center; min-height: 280px; }
+.cert { background: #0f0f0f; border: 1px solid var(--line); padding: 24px; display: flex; align-items: center; justify-content: center; min-height: 280px; }
 .cert img { max-height: 420px; width: auto; max-width: 100%; }
 .cert.tall img { max-height: 420px; }
 
@@ -151,12 +151,12 @@ nav.main a:hover, nav.main a:focus-visible { border-color: var(--green); color: 
 .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 32px; }
 .filters button {
   font-family: var(--mono); font-size: 15px; letter-spacing: .04em;
-  background: #fff; color: var(--ink); border: 1px solid var(--line); padding: 10px 16px; cursor: pointer;
+  background: #0f0f0f; color: var(--ink); border: 1px solid var(--line); padding: 10px 16px; cursor: pointer;
 }
 .filters button[aria-pressed="true"], .filters button:hover, .filters button:focus-visible { border-color: var(--green); color: var(--green); outline: none; }
-.filters button[aria-pressed="true"] { background: var(--green); color: #fff; border-color: var(--green); }
+.filters button[aria-pressed="true"] { background: var(--green); color: #000; border-color: var(--green); }
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-.card { background: #fff; border: 1px solid var(--line); display: flex; flex-direction: column; }
+.card { background: #0f0f0f; border: 1px solid var(--line); display: flex; flex-direction: column; }
 .card[hidden] { display: none; }
 .card .frame { aspect-ratio: 920 / 334; overflow: hidden; background: var(--offwhite); }
 .card .frame img { width: 100%; height: 100%; object-fit: cover; }
@@ -210,4 +210,4 @@ footer.foot p { margin: 0; font-size: 16px; color: var(--ink-soft); }
 /* ---------- Multi-page additions ---------- */
 a.svc { display: block; color: inherit; text-decoration: none; }
 a.svc:hover, a.svc:focus-visible { background: var(--offwhite); outline: none; }
-nav.main a[aria-current="page"] { border-color: var(--green); color: var(--green); background: #fff; }
+nav.main a[aria-current="page"] { border-color: var(--green); color: var(--green); background: #0f0f0f; }
