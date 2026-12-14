@@ -288,3 +288,7 @@ header.top { background: linear-gradient(to bottom, #ffffff 0%, #000000 90%, #ff
 .card .meta { padding: 22px 26px 26px; }
 .card h3 { font-size: 22px; }
 @media (max-width: 1000px) { .grid { grid-template-columns: 1fr; } }
+
+/* ---------- V8: Home photo moves to its own full row, at its largest clear size (920px) ---------- */
+.hero-grid { grid-template-columns: 1fr; gap: 48px; }
+.hero-media { max-width: 920px; width: 100%; margin: 0 auto; }
