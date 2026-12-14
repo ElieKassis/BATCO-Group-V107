@@ -38,7 +38,7 @@ p { margin: 0 0 1em; }
 .sec-head .idx { font-family: var(--mono); font-size: 15px; color: var(--green); }
 
 /* ---------- Banner (off-white) ---------- */
-.banner { background: var(--offwhite); position: relative; overflow: hidden; }
+.banner { background: linear-gradient(to top, #ffffff 0%, #000000 100%); position: relative; overflow: hidden; }
 .banner::before {
   content: ""; position: absolute; inset: 0; pointer-events: none;
   background-image:
@@ -254,3 +254,6 @@ header.top { background: #b5b5b5; border-bottom: 1px solid #9c9c9c; }
 header.top nav.main a { color: #000000; }
 header.top nav.main a:hover, header.top nav.main a:focus-visible { border-color: #000000; color: #000000; }
 header.top nav.main a[aria-current="page"] { border-color: #0c4a2c; color: #0c4a2c; background: transparent; }
+
+/* ---------- Banner gradient: white at the bottom, black at the top (V4) ---------- */
+.banner { background: linear-gradient(to top, #ffffff 0%, #000000 100%); }
