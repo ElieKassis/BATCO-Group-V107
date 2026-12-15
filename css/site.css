@@ -417,3 +417,7 @@ footer.foot .foot-nav a, footer.foot .foot-top { color: #0b1f4d; }
 footer.foot .foot-nav a:hover, footer.foot .foot-nav a:focus-visible { border-color: #0b1f4d; color: #0b1f4d; background: #a9d8f5; }
 footer.foot .foot-top:hover, footer.foot .foot-top:focus-visible { border-color: #0b1f4d; background: #a9d8f5; }
 .svc p, .card p, .cert-text p, .mv-card p, .member p { color: var(--ink-soft); }
+
+/* ---------- Bleue: accents navy instead of yellow (header menu keeps its yellow highlight) ---------- */
+:root { --green: #0b1f4d; }
+body::before { background-image: linear-gradient(to right, rgba(11,31,77,.12) 1px, transparent 1px), linear-gradient(to bottom, rgba(11,31,77,.12) 1px, transparent 1px); }
