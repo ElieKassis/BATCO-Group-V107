@@ -350,3 +350,7 @@ body::before {
 .cert-text h3 { font-size: 30px; margin-bottom: 12px; color: var(--green); }
 .cert-text p { font-size: 19px; margin: 0; color: var(--ink-soft); }
 @media (max-width: 680px) { .cert-row { grid-template-columns: 1fr; } }
+
+/* ---------- V21: footer uses the banner gradient in the opposite order (black at top, white at bottom) ---------- */
+footer.foot { background: linear-gradient(to bottom, #000000 0%, #ffffff 100%); }
+footer.foot p { color: #111111; }
