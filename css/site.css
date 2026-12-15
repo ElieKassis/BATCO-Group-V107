@@ -341,3 +341,12 @@ body::before {
 
 /* ---------- V18: certificates keep their real proportions (no stretching) ---------- */
 .cert img { height: auto; width: auto; max-width: 100%; max-height: 420px; object-fit: contain; }
+
+/* ---------- V19: certificates in a column, each with its text on the right ---------- */
+.cert-list { display: grid; gap: 28px; max-width: 980px; }
+.cert-row { display: grid; grid-template-columns: 280px 1fr; gap: 32px; align-items: center; background: #0f0f0f; border: 1px solid var(--line); padding: 24px; }
+.cert-img { background: #ffffff; display: flex; align-items: center; justify-content: center; padding: 16px; min-height: 180px; }
+.cert-img img { width: 100%; height: auto; max-height: 240px; object-fit: contain; }
+.cert-text h3 { font-size: 30px; margin-bottom: 12px; color: var(--green); }
+.cert-text p { font-size: 19px; margin: 0; color: var(--ink-soft); }
+@media (max-width: 680px) { .cert-row { grid-template-columns: 1fr; } }
