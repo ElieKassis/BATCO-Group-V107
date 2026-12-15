@@ -305,3 +305,4 @@ header.top nav.main a[aria-current="page"] { border-color: #0c4a2c; color: #0c4a
 .hero-media img { aspect-ratio: 1839 / 523; object-fit: cover; }
 .hero-media .cap { padding: 12px 20px; background: #0f0f0f; margin-top: 0; font-size: 16px; }
 .hero-media::before, .hero-media::after { display: none; }
+.hero-media img { max-width: none; width: 100%; }
