@@ -385,3 +385,6 @@ footer.foot .foot-row > p { align-self: flex-end; color: #111111; font-size: 13p
 
 /* ---------- V29: service titles in yellow ---------- */
 .svc h3 { color: var(--green); }
+
+/* ---------- V30: mission and vision icons in yellow; heading in the logo navy ---------- */
+#mission .sec-head h2 { color: #1b2674; }
