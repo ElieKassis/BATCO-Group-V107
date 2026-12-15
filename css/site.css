@@ -306,3 +306,7 @@ header.top nav.main a[aria-current="page"] { border-color: #0c4a2c; color: #0c4a
 .hero-media .cap { padding: 12px 20px; background: #0f0f0f; margin-top: 0; font-size: 16px; }
 .hero-media::before, .hero-media::after { display: none; }
 .hero-media img { max-width: none; width: 100%; }
+
+/* ---------- V10 fix: Home photo spans the same width as the stats row above it ---------- */
+.hero-media { max-width: none; width: 100%; margin: 0; padding: 0; border: 0; background: transparent; }
+.hero-media img { width: 100%; max-width: none; }
