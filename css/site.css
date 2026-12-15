@@ -354,3 +354,8 @@ body::before {
 /* ---------- V21: footer uses the banner gradient in the opposite order (black at top, white at bottom) ---------- */
 footer.foot { background: linear-gradient(to bottom, #000000 0%, #ffffff 100%); }
 footer.foot p { color: #111111; }
+
+/* ---------- V22: shorter footer, copyright text at the bottom right on the white part ---------- */
+footer.foot { padding: 0; height: 64px; display: flex; align-items: flex-end; }
+footer.foot .wrap { width: 100%; display: flex; justify-content: flex-end; align-items: flex-end; padding-bottom: 14px; }
+footer.foot p { margin: 0; font-size: 13px; }
