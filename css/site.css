@@ -401,3 +401,5 @@ footer.foot .foot-row { flex-wrap: nowrap; }
 footer.foot .foot-nav { flex: 1 1 auto; min-width: 0; }
 footer.foot .foot-right { flex-shrink: 0; }
 @media (max-width: 760px) { footer.foot .foot-row { flex-wrap: wrap; } }
+footer.foot .foot-nav { gap: 4px; }
+footer.foot .foot-nav a { padding: 8px 8px; }
