@@ -336,4 +336,4 @@ body::before {
     linear-gradient(to bottom, rgba(255,210,4,.08) 1px, transparent 1px);
   background-size: 56px 56px;
 }
-header.top, main, .banner, .sec, footer.foot { position: relative; z-index: 1; }
+.sec, footer.foot, main { position: relative; z-index: 1; }
