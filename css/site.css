@@ -365,3 +365,12 @@ footer.foot p { margin: 0; font-size: 13px; }
 
 /* ---------- V24: footer text aligned to the right edge of the page content area ---------- */
 footer.foot .wrap { width: min(1200px, calc(100% - 40px)); margin: 0 auto; }
+
+/* ---------- V25: footer with quick links and a back-to-top link ---------- */
+footer.foot { height: auto; display: block; padding: 0; }
+footer.foot .foot-row { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; padding-top: 18px; padding-bottom: 14px; }
+footer.foot .foot-nav { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+footer.foot .foot-nav a { font-family: var(--mono); font-size: 13px; color: #111111; text-decoration: none; }
+footer.foot .foot-nav a:hover, footer.foot .foot-nav a:focus-visible { text-decoration: underline; }
+footer.foot .foot-top { font-weight: 600; }
+footer.foot p { margin: 0; font-size: 13px; }
