@@ -404,3 +404,16 @@ footer.foot .foot-right { flex-shrink: 0; }
 footer.foot .foot-nav { gap: 4px; }
 footer.foot .foot-nav a { padding: 8px 8px; }
 footer.foot .foot-nav a { letter-spacing: 0; padding: 8px 6px; }
+
+/* ---------- Bleue: black page areas become light blue; text on them switches to navy ---------- */
+:root { --ink: #0b1f4d; --ink-soft: #24386b; --line: #8fb8d8; }
+body { background: linear-gradient(to top, #ffffff 0%, #bde4ff 100%) fixed; color: var(--ink); }
+footer.foot { background: linear-gradient(to bottom, #bde4ff 0%, #ffffff 100%); }
+.stats, .hero-media, .hero-media .cap, .member, .svc, .cert, .card, .cert-row, .thanks, .filters button, .approach li, .tl-card, input, textarea, select {
+  background: #a9d8f5 !important; color: var(--ink);
+}
+nav.main a[aria-current="page"] { background: #a9d8f5; }
+footer.foot .foot-nav a, footer.foot .foot-top { color: #0b1f4d; }
+footer.foot .foot-nav a:hover, footer.foot .foot-nav a:focus-visible { border-color: #0b1f4d; color: #0b1f4d; background: #a9d8f5; }
+footer.foot .foot-top:hover, footer.foot .foot-top:focus-visible { border-color: #0b1f4d; background: #a9d8f5; }
+.svc p, .card p, .cert-text p, .mv-card p, .member p { color: var(--ink-soft); }
