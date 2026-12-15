@@ -337,3 +337,4 @@ body::before {
   background-size: 56px 56px;
 }
 .sec, footer.foot, main { position: relative; z-index: 1; }
+.sec, footer.foot { background: transparent; }
