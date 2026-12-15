@@ -326,3 +326,14 @@ header.top nav.main a[aria-current="page"] { border-color: #ffd204; color: #ffd2
 
 /* ---------- V15: home page without the big title and the Explore section ---------- */
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+/* ---------- V16: the page body carries the banner style (white-to-black gradient, grid, yellow line) ---------- */
+body { background: linear-gradient(to top, #ffffff 0%, #000000 100%) fixed; }
+body::before {
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background-image:
+    linear-gradient(to right, rgba(255,210,4,.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,210,4,.08) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+header.top, main, .banner, .sec, footer.foot { position: relative; z-index: 1; }
