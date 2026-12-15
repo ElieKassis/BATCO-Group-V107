@@ -374,3 +374,11 @@ footer.foot .foot-nav a { font-family: var(--mono); font-size: 13px; color: #111
 footer.foot .foot-nav a:hover, footer.foot .foot-nav a:focus-visible { text-decoration: underline; }
 footer.foot .foot-top { font-weight: 600; }
 footer.foot p { margin: 0; font-size: 13px; }
+
+/* ---------- V27: footer twice as tall; menu-style links on the black part; copyright on the white part ---------- */
+footer.foot { min-height: 108px; }
+footer.foot .foot-row { min-height: 108px; flex-direction: column; justify-content: space-between; align-items: stretch; padding-top: 14px; padding-bottom: 12px; }
+footer.foot .foot-nav { gap: 6px; }
+footer.foot .foot-nav a { font-family: var(--mono); font-size: 15px; letter-spacing: .04em; color: #ffffff; padding: 8px 12px; border: 1px solid transparent; text-decoration: none; }
+footer.foot .foot-nav a:hover, footer.foot .foot-nav a:focus-visible { border-color: #ffffff; color: #ffffff; text-decoration: none; }
+footer.foot .foot-row > p { align-self: flex-end; color: #111111; font-size: 13px; }
