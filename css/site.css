@@ -310,3 +310,10 @@ header.top nav.main a[aria-current="page"] { border-color: #000000; color: #0000
 /* ---------- V10 fix: Home photo spans the same width as the stats row above it ---------- */
 .hero-media { max-width: none; width: 100%; margin: 0; padding: 0; border: 0; background: transparent; }
 .hero-media img { width: 100%; max-width: none; }
+
+/* ---------- V12: banner colours from V7 (header white-black-white fade, white menu text, black hero) ---------- */
+header.top { background: linear-gradient(to bottom, #ffffff 0%, #000000 90%, #ffffff 100%); border-bottom: 1px solid #333333; }
+header.top nav.main a { color: #ffffff; }
+header.top nav.main a:hover, header.top nav.main a:focus-visible { border-color: #ffffff; color: #ffffff; }
+header.top nav.main a[aria-current="page"] { border-color: #ffd204; color: #ffd204; background: transparent; }
+.banner { background: #000000; }
