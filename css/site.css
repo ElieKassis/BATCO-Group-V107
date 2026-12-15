@@ -292,3 +292,10 @@ header.top { background: linear-gradient(to bottom, #ffffff 0%, #000000 90%, #ff
 /* ---------- V8: Home photo moves to its own full row, at its largest clear size (920px) ---------- */
 .hero-grid { grid-template-columns: 1fr; gap: 48px; }
 .hero-media { max-width: 920px; width: 100%; margin: 0 auto; }
+
+/* ---------- V9: colors of V4 (gray header, white-to-black banner gradient, black page) ---------- */
+header.top { background: #b5b5b5; border-bottom: 1px solid #9c9c9c; }
+header.top nav.main a { color: #000000; }
+header.top nav.main a:hover, header.top nav.main a:focus-visible { border-color: #000000; color: #000000; }
+header.top nav.main a[aria-current="page"] { border-color: #0c4a2c; color: #0c4a2c; background: transparent; }
+.banner { background: linear-gradient(to top, #ffffff 0%, #000000 100%); }
