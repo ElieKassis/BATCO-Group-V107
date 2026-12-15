@@ -359,3 +359,6 @@ footer.foot p { color: #111111; }
 footer.foot { padding: 0; height: 64px; display: flex; align-items: flex-end; }
 footer.foot .wrap { width: 100%; display: flex; justify-content: flex-end; align-items: flex-end; padding-bottom: 14px; }
 footer.foot p { margin: 0; font-size: 13px; }
+
+/* ---------- V23: certification boxes use the full content width, like the services boxes ---------- */
+.cert-list { max-width: none; width: 100%; }
