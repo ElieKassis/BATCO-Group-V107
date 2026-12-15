@@ -323,3 +323,6 @@ header.top nav.main a[aria-current="page"] { border-color: #ffd204; color: #ffd2
 .page-banner .mono { margin-bottom: 14px; }
 .page-banner .page-title { font-family: var(--display); font-weight: 700; font-size: clamp(36px, 5vw, 64px); line-height: 1; text-transform: uppercase; }
 .page-banner .page-title span { color: var(--green); }
+
+/* ---------- V15: home page without the big title and the Explore section ---------- */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
