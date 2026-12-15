@@ -316,4 +316,4 @@ header.top { background: linear-gradient(to bottom, #ffffff 0%, #000000 90%, #ff
 header.top nav.main a { color: #ffffff; }
 header.top nav.main a:hover, header.top nav.main a:focus-visible { border-color: #ffffff; color: #ffffff; }
 header.top nav.main a[aria-current="page"] { border-color: #ffd204; color: #ffd204; background: transparent; }
-.banner { background: #000000; }
+.banner { background: linear-gradient(to top, #ffffff 0%, #000000 100%); }
