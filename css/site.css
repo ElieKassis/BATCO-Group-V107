@@ -362,3 +362,6 @@ footer.foot p { margin: 0; font-size: 13px; }
 
 /* ---------- V23: certification boxes use the full content width, like the services boxes ---------- */
 .cert-list { max-width: none; width: 100%; }
+
+/* ---------- V24: footer text aligned to the right edge of the page content area ---------- */
+footer.foot .wrap { width: min(1200px, calc(100% - 40px)); margin: 0 auto; }
