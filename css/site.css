@@ -382,3 +382,6 @@ footer.foot .foot-nav { gap: 6px; }
 footer.foot .foot-nav a { font-family: var(--mono); font-size: 15px; letter-spacing: .04em; color: #ffffff; padding: 8px 12px; border: 1px solid transparent; text-decoration: none; }
 footer.foot .foot-nav a:hover, footer.foot .foot-nav a:focus-visible { border-color: #ffffff; color: #ffffff; text-decoration: none; }
 footer.foot .foot-row > p { align-self: flex-end; color: #111111; font-size: 13px; }
+
+/* ---------- V29: service titles in yellow ---------- */
+.svc h3 { color: var(--green); }
