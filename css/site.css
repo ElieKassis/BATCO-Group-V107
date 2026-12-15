@@ -6,8 +6,8 @@
   --offwhite: #000000;
   --ink: #ffffff;
   --ink-soft: #c4c9c1;
-  --green: #3fd28c;
-  --green-soft: #2aa86e;
+  --green: #ffd204;
+  --green-soft: #e6b800;
   --line: #262a26;
   --display: "Chakra Petch", "Trebuchet MS", sans-serif;
   --body: "IBM Plex Sans", "Segoe UI", Arial, sans-serif;
@@ -43,8 +43,8 @@ p { margin: 0 0 1em; }
 .banner::before {
   content: ""; position: absolute; inset: 0; pointer-events: none;
   background-image:
-    linear-gradient(to right, rgba(63,210,140,.09) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(63,210,140,.09) 1px, transparent 1px);
+    linear-gradient(to right, rgba(255,210,4,.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,210,4,.09) 1px, transparent 1px);
   background-size: 56px 56px;
   mask-image: linear-gradient(to bottom, #000 30%, transparent 100%);
 }
@@ -235,26 +235,26 @@ nav.main a[aria-current="page"] { border-color: var(--green); color: var(--green
 /* ---------- Header banner in white (V3) ---------- */
 header.top { background: #ffffff; border-bottom: 1px solid #d6d8cf; }
 header.top nav.main a { color: #000000; }
-header.top nav.main a:hover, header.top nav.main a:focus-visible { border-color: #0c4a2c; color: #0c4a2c; }
-header.top nav.main a[aria-current="page"] { border-color: #0c4a2c; color: #0c4a2c; background: #ffffff; }
+header.top nav.main a:hover, header.top nav.main a:focus-visible { border-color: #000000; color: #000000; }
+header.top nav.main a[aria-current="page"] { border-color: #000000; color: #000000; background: #ffffff; }
 
 /* ---------- Header in dark green (V3) ---------- */
-header.top { background: #0c4a2c; border-bottom: 1px solid #0c4a2c; }
+header.top { background: #ffd204; border-bottom: 1px solid #ffd204; }
 header.top nav.main a { color: #ffffff; }
 header.top nav.main a:hover, header.top nav.main a:focus-visible { border-color: #ffffff; color: #ffffff; }
-header.top nav.main a[aria-current="page"] { border-color: #3fd28c; color: #3fd28c; background: transparent; }
+header.top nav.main a[aria-current="page"] { border-color: #000000; color: #000000; background: transparent; }
 
 /* ---------- Header in light gray (V3) ---------- */
 header.top { background: #e4e4e4; border-bottom: 1px solid #c8c8c8; }
 header.top nav.main a { color: #000000; }
-header.top nav.main a:hover, header.top nav.main a:focus-visible { border-color: #0c4a2c; color: #0c4a2c; }
-header.top nav.main a[aria-current="page"] { border-color: #0c4a2c; color: #0c4a2c; background: transparent; }
+header.top nav.main a:hover, header.top nav.main a:focus-visible { border-color: #000000; color: #000000; }
+header.top nav.main a[aria-current="page"] { border-color: #000000; color: #000000; background: transparent; }
 
 /* ---------- Darker gray header, logo on the same gray (V3) ---------- */
 header.top { background: #b5b5b5; border-bottom: 1px solid #9c9c9c; }
 header.top nav.main a { color: #000000; }
 header.top nav.main a:hover, header.top nav.main a:focus-visible { border-color: #000000; color: #000000; }
-header.top nav.main a[aria-current="page"] { border-color: #0c4a2c; color: #0c4a2c; background: transparent; }
+header.top nav.main a[aria-current="page"] { border-color: #000000; color: #000000; background: transparent; }
 
 /* ---------- Banner gradient: white at the bottom, black at the top (V4) ---------- */
 .banner { background: linear-gradient(to top, #ffffff 0%, #000000 100%); }
@@ -267,15 +267,15 @@ body { background: #000000; }
 header.top { background: linear-gradient(to top, #ffffff 0%, #000000 100%); border-bottom: 1px solid #333333; }
 header.top nav.main a { color: #000000; }
 header.top nav.main a:hover, header.top nav.main a:focus-visible { border-color: #000000; color: #000000; }
-header.top nav.main a[aria-current="page"] { border-color: #0c4a2c; color: #0c4a2c; background: transparent; }
+header.top nav.main a[aria-current="page"] { border-color: #000000; color: #000000; background: transparent; }
 .banner { background: #000000; }
-.banner::before { background-image: linear-gradient(to right, rgba(63,210,140,.09) 1px, transparent 1px), linear-gradient(to bottom, rgba(63,210,140,.09) 1px, transparent 1px); }
+.banner::before { background-image: linear-gradient(to right, rgba(255,210,4,.09) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,210,4,.09) 1px, transparent 1px); }
 
 /* ---------- V6: header gradient white (top) -> black (just under the logo) -> white (bottom) ---------- */
 header.top { background: linear-gradient(to bottom, #ffffff 0%, #000000 68%, #ffffff 100%); border-bottom: 1px solid #333333; }
 header.top nav.main a { color: #ffffff; }
 header.top nav.main a:hover, header.top nav.main a:focus-visible { border-color: #ffffff; color: #ffffff; }
-header.top nav.main a[aria-current="page"] { border-color: #3fd28c; color: #3fd28c; background: transparent; }
+header.top nav.main a[aria-current="page"] { border-color: #000000; color: #000000; background: transparent; }
 
 /* ---------- V7: the black band moves down to sit under the menu ---------- */
 header.top { background: linear-gradient(to bottom, #ffffff 0%, #000000 90%, #ffffff 100%); }
@@ -297,7 +297,7 @@ header.top { background: linear-gradient(to bottom, #ffffff 0%, #000000 90%, #ff
 header.top { background: #b5b5b5; border-bottom: 1px solid #9c9c9c; }
 header.top nav.main a { color: #000000; }
 header.top nav.main a:hover, header.top nav.main a:focus-visible { border-color: #000000; color: #000000; }
-header.top nav.main a[aria-current="page"] { border-color: #0c4a2c; color: #0c4a2c; background: transparent; }
+header.top nav.main a[aria-current="page"] { border-color: #000000; color: #000000; background: transparent; }
 .banner { background: linear-gradient(to top, #ffffff 0%, #000000 100%); }
 
 /* ---------- V10: Home photo runs the full screen width, from the 1839px source so it stays clear ---------- */
