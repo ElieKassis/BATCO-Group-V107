@@ -338,3 +338,6 @@ body::before {
 }
 .sec, footer.foot, main { position: relative; z-index: 1; }
 .sec, footer.foot { background: transparent; }
+
+/* ---------- V18: certificates keep their real proportions (no stretching) ---------- */
+.cert img { height: auto; width: auto; max-width: 100%; max-height: 420px; object-fit: contain; }
