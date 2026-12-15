@@ -1,0 +1,23 @@
+    <div class="cert-list">
+      <article class="cert-row">
+        <div class="cert-img"><img src="img/full_certification_142649212112.jpg" alt="OHSAS 18001 Bureau Veritas certification" width="500" height="260"></div>
+        <div class="cert-text">
+          <h3>OHSAS 18001</h3>
+          <p>Occupational health and safety management system, certified by Bureau Veritas.</p>
+        </div>
+      </article>
+      <article class="cert-row">
+        <div class="cert-img"><img src="img/full_certification_144854806194.png" alt="ISO 9001 certified system, quality" width="422" height="782"></div>
+        <div class="cert-text">
+          <h3>ISO 9001</h3>
+          <p>Quality management system, certified as a Certified System (Quality ISO 9001).</p>
+        </div>
+      </article>
+      <article class="cert-row">
+        <div class="cert-img"><img src="img/full_certification_144854850646.jpg" alt="ISO 14001 Bureau Veritas certification, UKAS management systems" width="2400" height="901"></div>
+        <div class="cert-text">
+          <h3>ISO 14001</h3>
+          <p>Environmental management system, certified by Bureau Veritas and accredited by UKAS Management Systems (008).</p>
+        </div>
+      </article>
+    </div>
